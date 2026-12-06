@@ -403,11 +403,14 @@ img { max-width: 100%; height: auto; display: block; }
 .hero-title { font-family: var(--game-font); font-weight: bold; }
 
 .hero-tagline {
+  font-family: var(--mono);
   font-size: var(--h2-size);
   line-height: 118%;
 }
 
 /* ---------- About ---------- */
+#about h2 { font: bold var(--h2-size)/118% var(--game-font); }
+
 .about-blocks {
   display: flex;
   flex-direction: column;
