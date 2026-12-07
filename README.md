@@ -12,6 +12,8 @@ css/styles.css                   All styles (colors and fonts are set at the top
 js/main.js                       Game URL setting and mobile menu toggle
 images/team/                     Team photos
 images/team/placeholder-avatar.svg  Neutral avatar used until real photos are added
+images/team/gameScreenshots/     Screenshots shown in the Game Screenshots section
+demo/                            Demo video
 docs/                            PDFs and other downloadable documents
 .nojekyll                        Tells GitHub Pages to serve files as-is
 ```
