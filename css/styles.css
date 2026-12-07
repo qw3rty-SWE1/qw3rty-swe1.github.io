@@ -432,6 +432,25 @@ img { max-width: 100%; height: auto; display: block; }
 /* ---------- Deliverables ---------- */
 .deliverable p { flex-grow: 1; }
 
+/* ---------- Game screenshots ---------- */
+.screenshot > a {
+  display: block;
+  width: 100%;
+  border: var(--border-w) solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color var(--duration) ease, box-shadow var(--duration) ease;
+}
+.screenshot > a:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+
+/* Same-shaped thumbnails, cropped from the top so each screen's title stays visible */
+.screenshot img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+}
+
 /* ---------- Tables ---------- */
 .table-wrap {
   border: var(--border-w) solid var(--border);
