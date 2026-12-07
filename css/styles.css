@@ -403,11 +403,14 @@ img { max-width: 100%; height: auto; display: block; }
 .hero-title { font-family: var(--game-font); font-weight: bold; }
 
 .hero-tagline {
+  font-family: var(--mono);
   font-size: var(--h2-size);
   line-height: 118%;
 }
 
 /* ---------- About ---------- */
+#about h2 { font: bold var(--h2-size)/118% var(--game-font); }
+
 .about-blocks {
   display: flex;
   flex-direction: column;
@@ -428,6 +431,25 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- Deliverables ---------- */
 .deliverable p { flex-grow: 1; }
+
+/* ---------- Game screenshots ---------- */
+.screenshot > a {
+  display: block;
+  width: 100%;
+  border: var(--border-w) solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: border-color var(--duration) ease, box-shadow var(--duration) ease;
+}
+.screenshot > a:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+
+/* Same-shaped thumbnails, cropped from the top so each screen's title stays visible */
+.screenshot img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top;
+}
 
 /* ---------- Tables ---------- */
 .table-wrap {

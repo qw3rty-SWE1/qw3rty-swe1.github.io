@@ -3,7 +3,7 @@
 // Set this to the live game URL, e.g. "https://example.com/qw3rty/".
 // Every "Play" button on the page reads from this one value.
 // While it is empty, those buttons are shown as disabled with a "Coming soon" note.
-const GAME_URL = "";
+const GAME_URL = "https://swe-1-type-racer-game.github.io/qw3rty-game/";
 
 // Lets the CSS collapse the mobile menu only when JavaScript is available to open it.
 document.documentElement.classList.add("js");

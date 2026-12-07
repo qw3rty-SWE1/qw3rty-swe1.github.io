@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>qw3rty | Software Engineering Course Project</title>
-  <meta name="description" content="qw3rty is a typeracing-style math game for Massachusetts 4th graders. This site covers the project's background, deliverables, assignments, and team.">
+  <title>Qw3rty | Software Engineering Course Project</title>
+  <meta name="description" content="Qw3rty is a typeracing-style math game for Massachusetts 4th graders. This site covers the project's background, deliverables, assignments, and team.">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/main.js" defer></script>
 </head>
@@ -13,7 +13,7 @@
 
   <header class="site-header">
     <nav class="nav" aria-label="Main navigation">
-      <a class="nav-brand" href="#top">qw3rty</a>
+      <a class="nav-brand" href="#top">Qw3rty</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
         <span class="visually-hidden">Toggle menu</span>
         <span class="nav-toggle-bar" aria-hidden="true"></span>
@@ -21,6 +21,7 @@
       <ul class="nav-links" id="nav-links">
         <li><a href="#about">About</a></li>
         <li><a href="#deliverables">Deliverables</a></li>
+        <li><a href="#screenshots">Screenshots</a></li>
         <li><a href="#assignments">Assignments</a></li>
         <li><a href="#team">Team</a></li>
         <li><a href="#references">References</a></li>
@@ -33,10 +34,10 @@
     <section class="section hero" id="top" aria-labelledby="hero-title">
       <div class="container">
         <p class="eyebrow">A Software Engineering Course Project</p>
-        <h1 id="hero-title" class="hero-title">qw3rty</h1>
+        <h1 id="hero-title" class="hero-title">Qw3rty</h1>
         <p class="hero-tagline">Race the clock by typing your way through 4th grade math.</p>
         <div class="menu">
-          <a class="btn" data-game-link href="#" target="_blank" rel="noopener">Play qw3rty</a>
+          <a class="btn" data-game-link href="#" target="_blank" rel="noopener">Play Qw3rty</a>
           <a class="btn" href="#about">Learn more</a>
         </div>
         <p data-game-pending hidden>The game link is coming soon.</p>
@@ -49,22 +50,22 @@
         <h2 id="about-title">About the Project</h2>
         <div class="about-blocks">
           <div class="stack">
-            <h3>Background and motivation</h3>
-            <p>The ability to recall math facts quickly and accurately is an important skill for developing students. Math facts can be drilled through various methods, like flash cards or worksheets; however, combining math fact recall with typing practice trains two skills at once and keeps students engaged. Typing is another essential skill that students need to practice and develop in the digital age. This game is designed to combine these two important skills in a fun and engaging way. Students can compete for the fastest time during their session and try to beat their own high scores, all while enjoying the process of learning.</p>
+            <h3 class="card-title">Background and motivation</h3>
+            <p>The ability to recall math facts quickly and accurately is an important skill for developing students. Math facts can be drilled through various methods, like flash cards or worksheets; however, combining math fact recall with typing practice trains two skills at once and keeps students engaged. Typing is another essential skill that students need to practice and develop in the digital age. This game is designed to combine these two important skills in a fun and engaging way. Students can compete for the highest score and try to beat their own records, all while enjoying the process of learning.</p>
           </div>
           <div class="stack">
-            <h3>Who it's for</h3>
-            <p>qw3rty is designed for 4th grade students in Massachusetts, along with the teachers who want an engaging way to reinforce math skills in class or at home. Its problems follow the grade 4 standards in the 2017 Massachusetts Curriculum Framework for Mathematics.</p>
+            <h3 class="card-title">Who it's for</h3>
+            <p>Qw3rty is designed for 4th grade students in Massachusetts, along with the teachers who want an engaging way to reinforce math skills in class or at home. Its problems follow the grade 4 standards in the 2017 Massachusetts Curriculum Framework for Mathematics.</p>
           </div>
           <div class="stack">
-            <h3>What the math covers</h3>
+            <h3 class="card-title">What the math covers</h3>
             <p>Prompts come from three areas of the grade 4 standards: addition, subtraction, multiplication, and division with whole numbers up to 1,000,000; equivalent fractions and adding and subtracting fractions with denominators of 2, 3, 4, 5, 6, 8, 10, 12, and 100; and converting between imperial units such as feet, inches, and yards. Every problem has a whole-number or fraction answer that is never negative, and division problems always divide evenly.</p>
           </div>
           <div class="stack">
             <h3>How it works</h3>
-            <p>A race is 5 math prompts long, and the timer starts as soon as the first prompt appears. Each prompt is shown in light gray with a question mark in place of the answer, for example 10 + 10 = ?. The player types the prompt exactly as shown, then types their answer, entering fractions as a/b, and presses Enter to submit.</p>
+            <p>A race is 10 math prompts long, and the timer starts as soon as the first prompt appears. Each prompt is shown in light gray with a question mark in place of the answer, for example 10 + 10 = ?. The player types the prompt exactly as shown, then types their answer, entering fractions as a/b, and presses Enter to submit.</p>
             <p>Mistakes are shown right away. A mistyped character turns red and is underlined, and the player must fix it with Backspace before they can keep typing. A wrong answer is also marked in red, and the player edits it and submits again. The timer keeps running while they make corrections, so accuracy matters as much as speed. A progress indicator and the elapsed time stay on screen for the whole race.</p>
-            <p>After the 5th correct answer, the results screen shows the player's total time, how many typing mistakes they made, and how many wrong answers they submitted. The five best times are shown on the main menu and results screen, so students can keep trying to beat their record.</p>
+            <p>After the 10th correct answer, the results screen shows the player's total time, how many typing mistakes they made, and how many wrong answers they submitted. The five best times are shown on the main menu and results screen, so students can keep trying to beat their record.</p>
             <p>qw3rty runs in a web browser, is built with Vite and React, and can be played entirely with a keyboard. There are no accounts to create and no personal information to enter, and the game uses no analytics, cookies, or third-party scripts.</p>
           </div>
         </div>
@@ -81,8 +82,8 @@
           </li>
           <li class="card">
             <span class="highlight-icon" aria-hidden="true">1st</span>
-            <strong class="card-title">Beat your best time</strong>
-            <p>Your top five times are shown after every race</p>
+            <strong class="card-title">Beat your best score</strong>
+            <p>Your top five scores are saved on the leaderboard</p>
           </li>
           <li class="card">
             <span class="highlight-icon" aria-hidden="true">✓</span>
@@ -103,42 +104,103 @@
           <li class="card deliverable">
             <h3 class="card-title">Prototype</h3>
             <span class="badge badge-live" data-game-badge>Live</span>
-            <p>A working, playable version of qw3rty that runs in the browser.</p>
-            <a class="btn" data-game-link href="#" target="_blank" rel="noopener">Play the prototype</a>
+            <p>A working, playable version of Qw3rty that runs in the browser.</p>
+            <a class="btn" data-game-link href="https://swe-1-type-racer-game.github.io/qw3rty-game/" target="_blank" rel="noopener">Play the prototype</a>
           </li>
 
           <li class="card deliverable">
             <h3 class="card-title">SRS</h3>
-            <span class="badge badge-soon">Coming soon</span>
-            <p>The Software Requirements Specification, which describes what qw3rty does and the requirements it must meet.</p>
-            <!-- When ready, replace the next line with:
-                 <a class="btn" href="docs/srs.pdf" target="_blank" rel="noopener">View SRS (PDF)</a> -->
-            <a class="btn" aria-disabled="true">View SRS (PDF)</a>
+            <span class="badge badge-live">Available</span>
+            <p>The Software Requirements Specification, which describes what Qw3rty does and the requirements it must meet.</p>
+            <a class="btn" href="https://docs.google.com/document/d/1JVOPp89hCl-NKkSIbbc7nQcRfvlU82Vh5S8OztQiO1M/edit?usp=sharing" target="_blank" rel="noopener">View SRS</a>
           </li>
 
           <li class="card deliverable">
-            <h3 class="card-title">Presentation Notes</h3>
-            <span class="badge badge-soon">Coming soon</span>
-            <p>Speaker notes and supporting material for our project presentation.</p>
-            <!-- When ready, replace the next line with:
-                 <a class="btn" href="docs/presentation-notes.pdf" target="_blank" rel="noopener">View notes (PDF)</a> -->
-            <a class="btn" aria-disabled="true">View notes (PDF)</a>
+            <h3 class="card-title">Presentation</h3>
+            <span class="badge badge-live">Available</span>
+            <p>The slides from our project presentation.</p>
+            <a class="btn" href="https://docs.google.com/presentation/d/1uPhC9cMVle22egp6W59iJJMirNB1ltQl6I73bJr0L1E/edit?usp=sharing" target="_blank" rel="noopener">View presentation</a>
           </li>
 
           <li class="card deliverable">
             <h3 class="card-title">Demo Video</h3>
-            <span class="badge badge-soon">Coming soon</span>
-            <p>A short walkthrough video showing qw3rty in action.</p>
-            <!-- When ready, replace the next line with:
-                 <a class="btn" href="docs/demo-video.mp4" target="_blank" rel="noopener">Watch demo</a>
-                 (or point href at a YouTube or other video URL) -->
-            <a class="btn" aria-disabled="true">Watch demo</a>
+            <span class="badge badge-live">Available</span>
+            <p>A short walkthrough video showing Qw3rty in action.</p>
+            <a class="btn" href="demo/qw3rtyDemoVideoV2.mp4" target="_blank" rel="noopener">Watch demo</a>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- 4. ASSIGNMENTS -->
+    <!-- 4. GAME SCREENSHOTS
+         To add one: put the image in images/team/gameScreenshots/ and copy a <li> below. -->
+    <section class="section" id="screenshots" aria-labelledby="screenshots-title">
+      <div class="container">
+        <h2 id="screenshots-title">Game Screenshots</h2>
+        <p>A look at each screen of Qw3rty. Select a screenshot to open it full size.</p>
+
+        <ul class="card-grid screenshot-grid">
+          <li class="card screenshot">
+            <a href="images/team/gameScreenshots/qwertyMainMenu.png" target="_blank" rel="noopener">
+              <img src="images/team/gameScreenshots/qwertyMainMenu.png" alt="The Qw3rty main menu with Begin Racing, Leaderboard, and Instructions buttons" width="1699" height="1239" loading="lazy">
+            </a>
+            <h3 class="card-title">Main Menu</h3>
+            <p>Start a race, check the leaderboard, or read how to play.</p>
+          </li>
+          <li class="card screenshot">
+            <a href="images/team/gameScreenshots/qwertyInstructions.png" target="_blank" rel="noopener">
+              <img src="images/team/gameScreenshots/qwertyInstructions.png" alt="The How to Play panel listing the five steps of a race" width="1641" height="1329" loading="lazy">
+            </a>
+            <h3 class="card-title">Instructions</h3>
+            <p>Step-by-step directions for playing a race.</p>
+          </li>
+          <li class="card screenshot">
+            <a href="images/team/gameScreenshots/qwertyRace.png" target="_blank" rel="noopener">
+              <img src="images/team/gameScreenshots/qwertyRace.png" alt="A race in progress, with the progress bar, timer, a word problem about candies, and the typing box" width="1021" height="769" loading="lazy">
+            </a>
+            <h3 class="card-title">Racing</h3>
+            <p>Type the word problem exactly as shown while the timer runs.</p>
+          </li>
+          <li class="card screenshot">
+            <a href="images/team/gameScreenshots/qwertyError.png" target="_blank" rel="noopener">
+              <img src="images/team/gameScreenshots/qwertyError.png" alt="A typing mistake highlighted in red, with an Incorrect input message at the top" width="1032" height="806" loading="lazy">
+            </a>
+            <h3 class="card-title">Typing Mistake</h3>
+            <p>A wrong character turns red and must be fixed before you can keep going.</p>
+          </li>
+          <li class="card screenshot">
+            <a href="images/team/gameScreenshots/qwertyAnswer.png" target="_blank" rel="noopener">
+              <img src="images/team/gameScreenshots/qwertyAnswer.png" alt="The fully typed prompt shown in green, with an answer box asking the player to solve the word problem" width="1029" height="822" loading="lazy">
+            </a>
+            <h3 class="card-title">Answering</h3>
+            <p>Once the prompt is typed correctly, solve the problem to move on.</p>
+          </li>
+          <li class="card screenshot">
+            <a href="images/team/gameScreenshots/qwertyPaused.png" target="_blank" rel="noopener">
+              <img src="images/team/gameScreenshots/qwertyPaused.png" alt="The Game Paused window with Resume, Restart, and Quit to Main Menu buttons" width="1033" height="799" loading="lazy">
+            </a>
+            <h3 class="card-title">Paused</h3>
+            <p>Take a break, then resume, restart, or quit.</p>
+          </li>
+          <li class="card screenshot">
+            <a href="images/team/gameScreenshots/qwertyResults.png" target="_blank" rel="noopener">
+              <img src="images/team/gameScreenshots/qwertyResults.png" alt="The results panel after the fifth prompt, showing the score and number of typos" width="1027" height="958" loading="lazy">
+            </a>
+            <h3 class="card-title">Results</h3>
+            <p>Your score and typo count, with options to play again or view the leaderboard.</p>
+          </li>
+          <li class="card screenshot">
+            <a href="images/team/gameScreenshots/qwertyLeaderboard.png" target="_blank" rel="noopener">
+              <img src="images/team/gameScreenshots/qwertyLeaderboard.png" alt="The leaderboard table listing rank, date, score, and time elapsed" width="1557" height="807" loading="lazy">
+            </a>
+            <h3 class="card-title">Leaderboard</h3>
+            <p>Your top five scores, with the date and time of each race.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. ASSIGNMENTS -->
     <section class="section" id="assignments" aria-labelledby="assignments-title">
       <div class="container">
         <h2 id="assignments-title">Assignments</h2>
@@ -192,11 +254,11 @@
       </div>
     </section>
 
-    <!-- 5. TEAM -->
+    <!-- 6. TEAM -->
     <section class="section" id="team" aria-labelledby="team-title">
       <div class="container">
         <h2 id="team-title">Meet the Team</h2>
-        <p>The people building qw3rty.</p>
+        <p>The people building Qw3rty.</p>
 
         <ul class="card-grid">
           <li class="card member">
@@ -248,11 +310,11 @@
       </div>
     </section>
 
-    <!-- 6. REFERENCES -->
+    <!-- 7. REFERENCES -->
     <section class="section" id="references" aria-labelledby="references-title">
       <div class="container">
         <h2 id="references-title">References and Bibliography</h2>
-        <p>The tools, standards, and background research behind qw3rty.</p>
+        <p>The tools, standards, and background research behind Qw3rty.</p>
 
         <div class="ref-groups">
           <div class="panel">
@@ -311,10 +373,10 @@
     </section>
   </main>
 
-  <!-- 7. FOOTER -->
+  <!-- 8. FOOTER -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-brand">qw3rty</p>
+      <p class="footer-brand">Qw3rty</p>
       <p>
         <span>Software Engineering I</span>
         <span aria-hidden="true">·</span>
